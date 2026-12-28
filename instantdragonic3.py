@@ -1,6 +1,6 @@
 
 # This script is for holy dragon, young dragon, and unstable dragon
-
+# Same as dragonic3 but instant AND only for holy dragon fragments
 import minescript as m
 import time
 import random
