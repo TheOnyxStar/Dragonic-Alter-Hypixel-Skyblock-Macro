@@ -1,5 +1,4 @@
 
-# This script is for holy dragon, young dragon, and unstable dragon
 
 import minescript as m
 import time
