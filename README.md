@@ -4,8 +4,8 @@ dragonic2.py is for the Protector and Old Dragon Boots.
 
 Instructions:
 Go to the dragonic alter
-Set up buy orders for the designated dragon fragments of 800 pieces
-Have bacpacks empty
+Set up buy orders for the designated dragon fragments of 800 pieces (all buy orders must be filled in order for the script to work properly
+Have backpacks empty
 Look at the dragonic alter and start the script
 For ALL scripts, make sure that you start the script in hotbat slot 1, otherwise bugs may occur
 
