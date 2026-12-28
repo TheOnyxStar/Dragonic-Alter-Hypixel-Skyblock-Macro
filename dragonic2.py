@@ -107,7 +107,7 @@ while True:
         time.sleep(random.uniform(.1, .2))
         pyautogui.click(850, 320)
         time.sleep(random.uniform(1, 2))
-        for i in range(2):
+        for i in range(20):
             pyautogui.click(850, 320)
             time.sleep(random.uniform(.1, .2))
 
