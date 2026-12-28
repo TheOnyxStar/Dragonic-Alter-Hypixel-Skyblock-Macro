@@ -1,3 +1,4 @@
+# This script is for protector dragon and old dragon
 
 import minescript as m
 import time
@@ -26,11 +27,11 @@ def has_leather_boots():
 def shift_click(x, y):
     pyautogui.keyDown("shift")
     pyautogui.moveTo(x, y)
-    time.sleep(0.2)
+    time.sleep(0.05)
     pyautogui.click()
-    time.sleep(0.3)
+    time.sleep(0.05)
     pyautogui.keyUp("shift")
-    time.sleep(random.uniform(.1, .2))
+    time.sleep(random.uniform(.05, .1))
 
 
 # Keep running until stopped
@@ -74,6 +75,16 @@ while True:
         shift_click(1050, 690)  # S7
         shift_click(1100, 690)  # S8
         shift_click(1150, 690)  # S9
+        
+        shift_click(750, 750)   # S1
+        shift_click(800, 750)   # S2
+        shift_click(835, 750)   # S3
+        shift_click(900, 750)   # S4
+        shift_click(950, 750)   # S5
+        shift_click(1000, 750)  # S6
+        shift_click(1050, 750)  # S7
+        shift_click(1100, 750)  # S8
+        shift_click(1150, 750)  # S9
         
         time.sleep(random.uniform(1, 2))
 
