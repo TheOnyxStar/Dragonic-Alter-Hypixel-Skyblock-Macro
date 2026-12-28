@@ -1,3 +1,6 @@
+# IMPORTANT: this bazaar script only buy orders holy, unstable, and protector dragon fragments. Only use in tandem with dragonic3.py. 
+# Do NOT use this with dragonic2.py.
+
 
 import minescript as m
 import time
