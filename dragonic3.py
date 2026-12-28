@@ -28,11 +28,11 @@ def has_leather_boots():
 def shift_click(x, y):
     pyautogui.keyDown("shift")
     pyautogui.moveTo(x, y)
-    time.sleep(0.2)
+    time.sleep(0.05)
     pyautogui.click()
-    time.sleep(0.3)
+    time.sleep(0.05)
     pyautogui.keyUp("shift")
-    time.sleep(random.uniform(.1, .2))
+    time.sleep(random.uniform(.05, .1))
 
 
 # Keep running until stopped
