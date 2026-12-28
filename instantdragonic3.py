@@ -113,7 +113,7 @@ while True:
     
 # Instant Buy 
             time.sleep(random.uniform(.5, .7))
-            pyautogui.moveTo(x=800, y=380)
+            pyautogui.click(x=800, y=380)
             time.sleep(random.uniform(.5, .7))
             pyautogui.click(x=800, y=380)
             time.sleep(random.uniform(.5, .7))
