@@ -41,54 +41,19 @@ while True:
     # Check if boots are available
     if not has_leather_boots():
 
-        m.chat("/backpacks")
+        m.chat("/bz")
         time.sleep(random.uniform(1, 1.5))
+        pyautogui.moveTo(x=850, y=540)
+        time.sleep(random.uniform(.1, .2))
+        pyautogui.click(x=850, y=540)
+        time.sleep(random.uniform(.5, 1))
+        pyautogui.moveTo(x=850, y=420)
+        time.sleep(random.uniform(.5, 1))
+        pyautogui.click(x=850, y=420)   
+        pyautogui.press("esc")
 
-        # Shift-click S1-S9
-        shift_click(750, 830)   # S1
-        shift_click(800, 830)   # S2
-        shift_click(835, 830)   # S3
-        shift_click(900, 830)   # S4
-        shift_click(950, 830)   # S5
-        shift_click(1000, 830)  # S6
-        shift_click(1050, 830)  # S7
-        shift_click(1100, 830)  # S8
-        shift_click(1150, 830)  # S9
-        
-        # Shift-click Inventory bar 1
-        shift_click(750, 630)   # S1
-        shift_click(800, 630)   # S2
-        shift_click(835, 630)   # S3
-        shift_click(900, 630)   # S4
-        shift_click(950, 630)   # S5
-        shift_click(1000, 630)  # S6
-        shift_click(1050, 630)  # S7
-        shift_click(1100, 630)  # S8
-        shift_click(1150, 630)  # S9       
-        
-        # Shift-click Inventory Bar 2
-        shift_click(750, 690)   # S1
-        shift_click(800, 690)   # S2
-        shift_click(835, 690)   # S3
-        shift_click(900, 690)   # S4
-        shift_click(950, 690)   # S5
-        shift_click(1000, 690)  # S6
-        shift_click(1050, 690)  # S7
-        shift_click(1100, 690)  # S8
-        shift_click(1150, 690)  # S9
 
-        # Shift-click inventory bar 3
-        shift_click(750, 750)   # S1
-        shift_click(800, 750)   # S2
-        shift_click(835, 750)   # S3
-        shift_click(900, 750)   # S4
-        shift_click(950, 750)   # S5
-        shift_click(1000, 750)  # S6
-        shift_click(1050, 750)  # S7
-        shift_click(1100, 750)  # S8
-        shift_click(1150, 750)  # S9
-        
-        
+
         time.sleep(random.uniform(1, 2))
 
         # Opens Bazaar and crafts leather boots
@@ -97,7 +62,7 @@ while True:
         time.sleep(random.uniform(1, 2))
         pyautogui.click(x=1010, y=530)
         time.sleep(random.uniform(1, 2))
-        pyautogui.click(x=820, y=420)
+        pyautogui.moveTo(x=820, y=420)
         time.sleep(random.uniform(.5, 1))
         pyautogui.click(x=820, y=420)
         time.sleep(random.uniform(1, 2))
